@@ -64,6 +64,31 @@ $$('.job-head').forEach(btn => btn.onclick = () => {
   body.style.maxHeight = open ? body.scrollHeight + 'px' : 0;
 });
 
+// Botones flotantes: abren el cargo correspondiente
+$$('.fchip[data-job]').forEach(ch => ch.addEventListener('click', () => {
+  const job = $$('.job')[+ch.dataset.job];
+  if (job && !job.classList.contains('open')) setTimeout(() => $('.job-head', job).click(), 700);
+}));
+
+// Parallax con el mouse
+const vis = $('#visual');
+if (vis && matchMedia('(hover:hover)').matches) {
+  vis.addEventListener('mousemove', e => {
+    const r = vis.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    $$('.fchip', vis).forEach(c => {
+      const d = +c.dataset.depth || 20;
+      c.style.transform = `translate(${x * d}px,${y * d}px)`;
+    });
+    $('.cutout', vis).style.translate = `${x * -14}px ${y * -8}px`;
+    $('.orb', vis).style.translate = `${x * 18}px ${y * 12}px`;
+  });
+  vis.addEventListener('mouseleave', () => {
+    $$('.fchip', vis).forEach(c => c.style.transform = '');
+    $('.cutout', vis).style.translate = ''; $('.orb', vis).style.translate = '';
+  });
+}
+
 // Filtros de experiencia
 $$('.filter').forEach(f => f.onclick = () => {
   $$('.filter').forEach(x => x.classList.remove('active'));
