@@ -50,7 +50,8 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,6vw,4.2rem);line-
 .hero .btn-li{background:#fff;color:var(--navy)}
 .loc{margin-top:1.4rem;color:#c7d2fe;font-size:.9rem}
 .hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(14px);border-radius:24px;padding:2rem;text-align:center}
-.avatar{width:120px;height:120px;margin:0 auto 1.5rem;border-radius:50%;display:grid;place-items:center;font-family:'Playfair Display',serif;font-size:2.8rem;background:linear-gradient(135deg,#818cf8,#38bdf8);box-shadow:0 0 0 6px rgba(255,255,255,.15)}
+.avatar{width:170px;height:170px;margin:0 auto 1.5rem;border-radius:50%;overflow:hidden;background:#e0e7ff;box-shadow:0 0 0 6px rgba(255,255,255,.25),0 12px 30px rgba(0,0,0,.35)}
+.avatar img{width:100%;height:100%;object-fit:cover;object-position:58% 12%;display:block}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .stats b{display:block;font-size:2rem;font-family:'Playfair Display',serif}
 .stats small{color:#c7d2fe;font-size:.78rem}
