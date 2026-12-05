@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javier Omar Alfaro Sandoval | Economista</title>
+<meta name="description" content="Portafolio profesional de Javier Omar Alfaro Sandoval, economista colegiado: logística, gestión de proyectos y mejora de procesos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="nav" id="nav">
+  <a href="#inicio" class="logo">J<span>A</span></a>
+  <nav>
+    <ul id="menu">
+      <li><a href="#perfil">Perfil</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#educacion">Educación</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#certificaciones">Certificaciones</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="nav-actions">
+    <button id="theme" class="icon-btn" aria-label="Cambiar tema">🌓</button>
+    <a class="btn btn-li small" href="https://www.linkedin.com/in/javier-omar-alfaro-sandoval" target="_blank" rel="noopener">LinkedIn</a>
+    <button id="burger" class="icon-btn burger" aria-label="Menú">☰</button>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-grid">
+    <div class="hero-text reveal">
+      <span class="badge">Economista colegiado · CEL N.° 12009</span>
+      <h1>Javier Omar<br><span class="grad">Alfaro Sandoval</span></h1>
+      <p class="typing">Especialista en <span id="typed"></span><span class="cursor">|</span></p>
+      <p class="lead">Experiencia en logística y gestión de la cadena de suministro en los sectores público y privado, con foco en eficiencia operativa, mejora de procesos e impacto social.</p>
+      <div class="cta">
+        <a class="btn btn-li" href="https://www.linkedin.com/in/javier-omar-alfaro-sandoval" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.76-2.05 4.02 0 4.76 2.65 4.76 6.08V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4z"/></svg>
+          Ver mi LinkedIn
+        </a>
+        <a class="btn btn-ghost" href="#experiencia">Explorar trayectoria ↓</a>
+      </div>
+      <p class="loc">📍 Lima, Perú</p>
+    </div>
+    <div class="hero-card reveal">
+      <div class="avatar">JA</div>
+      <div class="stats">
+        <div><b data-count="7" data-suffix="+">0</b><small>años de experiencia</small></div>
+        <div><b data-count="4">0</b><small>instituciones</small></div>
+        <div><b data-count="16" data-suffix="+">0</b><small>certificaciones</small></div>
+        <div><b data-count="2">0</b><small>títulos y formaciones</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="perfil" class="section">
+  <div class="container">
+    <h2 class="reveal">Perfil profesional</h2>
+    <div class="profile-grid">
+      <div class="reveal">
+        <p>Economista colegiado, N.° 12009 del Colegio de Economistas de Lima, con experiencia en logística y gestión de la cadena de suministro en los sectores público y privado, así como conocimientos en gestión de proyectos.</p>
+        <p>Especializado en la comunicación y coordinación con clientes internos y externos, la gestión documental, el seguimiento de procesos y la identificación de oportunidades de mejora continua. Orientado a la eficiencia operativa, la innovación y el desarrollo de soluciones sostenibles que contribuyan al cumplimiento de objetivos y a la generación de valor en las organizaciones.</p>
+      </div>
+      <div class="chips reveal">
+        <span>Economía</span><span>Logística</span><span>Gestión de Proyectos</span><span>Comunicación</span><span>Coordinación</span><span>Documentación</span><span>Seguimiento</span><span>Mejora de procesos</span><span>Innovación</span><span>Impacto social</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia" class="section alt">
+  <div class="container">
+    <h2 class="reveal">Experiencia profesional</h2>
+    <p class="sub reveal">Filtra por sector y haz clic en cada cargo para ver sus funciones.</p>
+    <div class="filters reveal">
+      <button class="filter active" data-f="all">Todos</button>
+      <button class="filter" data-f="publico">Sector público</button>
+      <button class="filter" data-f="privado">Sector privado</button>
+    </div>
+    <div class="timeline" id="timeline">
+
+      <article class="job reveal" data-s="publico">
+        <div class="dot"></div>
+        <button class="job-head" aria-expanded="false">
+          <div><h3>Asistente en Racionalización</h3><span class="org">INICTEL-UNI</span></div>
+          <span class="date">Dic 2022 – actualmente</span><span class="chev">+</span>
+        </button>
+        <div class="job-body"><ul>
+          <li>Apoyo en la elaboración y actualización de los documentos de gestión y mejora de procesos de la institución.</li>
+          <li>Atiendo, oriento y sensibilizo a los servidores de la institución en relación con sus procesos.</li>
+          <li>Elaboro y actualizo el inventario de procesos y documentos administrativos para contribuir a la gestión integrada de la institución.</li>
+          <li>Apoyo en actividades administrativas: reuniones de trabajo, recopilación y seguimiento de procesos, actas e informes, y archivo de documentos.</li>
+          <li>Transmito y replico los conocimientos generados para contribuir a los objetivos institucionales.</li>
+        </ul>
+        <div class="win">🏆 <b>Logro:</b> Participé en la elaboración y aprobación del Manual de Operaciones del INICTEL-UNI (Resolución Rectoral N.°1335-2025-UNI, 5 de mayo de 2025), contribuyendo a la organización y formalización de las funciones y responsabilidades de sus unidades.</div>
+        <div class="win">🏆 <b>Logro:</b> Participé en la implementación de la Unidad Funcional de Gestión de Investigación, Desarrollo e Innovación (UF-GIDI) del INICTEL-UNI, asumiendo el rol de Apoyo Administrativo-Técnico en representación de la Oficina de Planificación y Presupuesto (Res. Directoral N.°000057-2026-INICTEL-UNI/DE, 20 de abril de 2026).</div>
+        </div>
+      </article>
+
+      <article class="job reveal" data-s="publico">
+        <div class="dot"></div>
+        <button class="job-head" aria-expanded="false">
+          <div><h3>Asistente Administrativo</h3><span class="org">INICTEL-UNI</span></div>
+          <span class="date">Sep 2022 – Nov 2022</span><span class="chev">+</span>
+        </button>
+        <div class="job-body"><ul>
+          <li>Apoyé en la elaboración y actualización del Manual de Operaciones del INICTEL-UNI, en coordinación con la OCDO de la UNI.</li>
+          <li>Apoyé en la coordinación y programación de reuniones, y en la elaboración de actas con los acuerdos sobre el levantamiento y actualización de información de procesos y procedimientos de las unidades orgánicas.</li>
+        </ul></div>
+      </article>
+
+      <article class="job reveal" data-s="publico">
+        <div class="dot"></div>
+        <button class="job-head" aria-expanded="false">
+          <div><h3>Técnico administrativo</h3><span class="org">Municipalidad Distrital de Jesús María · Subgerencia de Fiscalización Tributaria</span></div>
+          <span class="date">Feb 2020 – Mar 2022</span><span class="chev">+</span>
+        </button>
+        <div class="job-body"><ul>
+          <li>Ejecuté actividades de recepción, clasificación, registro, distribución y archivo de documentos técnicos.</li>
+          <li>Elaboré informes mensuales del índice de desempeño del área, de acuerdo con el POI.</li>
+          <li>Coordiné actividades administrativas del parqueo vehicular, el comercio ambulatorio y la fiscalización tributaria.</li>
+          <li>Coordiné, evalué y verifiqué semanalmente el cumplimiento del POI; actualicé procedimientos y guías.</li>
+          <li>Emití liquidaciones de cobranza por impuesto predial, arbitrios municipales y multas tributarias, y emití valores de cobranza derivados a Ejecutoría Coactiva.</li>
+          <li>Realicé otras actividades de la Subgerencia; manejé el sistema SATMUN XP.</li>
+        </ul></div>
+      </article>
+
+      <article class="job reveal" data-s="publico">
+        <div class="dot"></div>
+        <button class="job-head" aria-expanded="false">
+          <div><h3>Técnico operador de plataforma</h3><span class="org">Municipalidad Distrital de Jesús María · Subgerencia de Servicios al Contribuyente</span></div>
+          <span class="date">Dic 2019 – Ene 2020</span><span class="chev">+</span>
+        </button>
+        <div class="job-body"><ul>
+          <li>Participé en la certificación del Sistema de Gestión Integrado con las normas ISO 9001:2015 e ISO 37001:2016, otorgada por la Asociación Civil BASC PERÚ.</li>
+          <li>Registré altas y bajas de predios, presenté declaraciones juradas del ingreso predial y determiné deudas tributarias (impuesto predial, arbitrios, multas).</li>
+          <li>Emití estados de cuenta corriente y orienté a los contribuyentes en materia tributaria municipal.</li>
+          <li>Realicé operaciones de compensación y transferencia de pagos; liquidé multas tributarias.</li>
+          <li>Elaboré reportes y estadísticas de atención a los contribuyentes.</li>
+        </ul></div>
+      </article>
+
+      <article class="job reveal" data-s="publico">
+        <div class="dot"></div>
+        <button class="job-head" aria-expanded="false">
+          <div><h3>Asistente administrativo</h3><span class="org">Municipalidad Distrital de San Juan de Miraflores · Subgerencia de Fiscalización Tributaria</span></div>
+          <span class="date">Ene 2019 – Abr 2019</span><span class="chev">+</span>
+        </button>
+        <div class="job-body"><ul>
+          <li>Realicé la emisión de resoluciones de determinación y de multas, y el seguimiento e ingreso de notificaciones de los valores.</li>
+          <li>Envié los valores a Ejecutoría Coactiva y consulté y revisé la deuda de los contribuyentes.</li>
+          <li>Determiné y liquidé la cuenta corriente del impuesto predial y arbitrios (recálculo de tributos).</li>
+          <li>Ingresé declaraciones juradas y requerimientos de fiscalización tributaria; atendí y orienté a los contribuyentes; elaboré informes.</li>
+        </ul></div>
+      </article>
+
+      <article class="job reveal" data-s="privado">
+        <div class="dot"></div>
+        <button class="job-head" aria-expanded="false">
+          <div><h3>Inventariador</h3><span class="org">Panorama Outsourcing Sociedad Anónima</span></div>
+          <span class="date">Ago 2017 – Abr 2018</span><span class="chev">+</span>
+        </button>
+        <div class="job-body"><ul>
+          <li>Desempeñé funciones de inventariador y apoyé en actividades de inventario para empresas de la Corporación Jeruth.</li>
+          <li>Recopilé información del inventario y coordiné con los administradores de tienda.</li>
+          <li>Asigné áreas en la zona de inventario, atendí y orienté en la plataforma y elaboré la hoja de resumen de inventario.</li>
+        </ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="educacion" class="section">
+  <div class="container">
+    <h2 class="reveal">Educación</h2>
+    <div class="cards two">
+      <div class="card reveal">
+        <span class="date">Mar 2011 – Dic 2020</span>
+        <h3>Economista colegiado</h3>
+        <p>Universidad Nacional del Callao</p>
+        <small>Colegiatura CEL N.° 12009</small>
+      </div>
+      <div class="card reveal">
+        <span class="date">May 2022 – Feb 2024</span>
+        <h3>Egresado técnico de almacenamiento e inventarios</h3>
+        <p>Zegel</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="habilidades" class="section alt">
+  <div class="container">
+    <h2 class="reveal">Habilidades técnicas y blandas</h2>
+    <div class="skills-grid">
+      <div class="reveal">
+        <div class="skill"><div class="s-top"><span>Gestión y modelamiento de procesos (BPM · Bizagi)</span><b>90%</b></div><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill"><div class="s-top"><span>Microsoft Office y análisis de datos</span><b>88%</b></div><div class="bar"><i data-w="88"></i></div></div>
+        <div class="skill"><div class="s-top"><span>Gestión pública y tributaria municipal</span><b>90%</b></div><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill"><div class="s-top"><span>Logística, almacenes e inventarios</span><b>80%</b></div><div class="bar"><i data-w="80"></i></div></div>
+        <div class="skill"><div class="s-top"><span>Portugués (A1–A2)</span><b>35%</b></div><div class="bar"><i data-w="35"></i></div></div>
+        <small class="note">Los porcentajes son una referencia visual de dominio.</small>
+      </div>
+      <div class="reveal skill-notes">
+        <div class="note-card"><h4>BPM y Bizagi</h4><p>Modelamiento, documentación y representación de procesos organizacionales con metodología BPM, orientados a la mejora, optimización y estandarización de procesos.</p></div>
+        <div class="note-card"><h4>Microsoft Office</h4><p>Edición de documentos, procesamiento de datos en hojas de cálculo y presentaciones, aplicadas a la gestión administrativa y a la elaboración de informes técnicos.</p></div>
+        <div class="note-card"><h4>Portugués (A1–A2)</h4><p>Comunicación oral básica, comprensión lectora, redacción básica y vocabulario profesional inicial.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certificaciones" class="section">
+  <div class="container">
+    <h2 class="reveal">Certificaciones</h2>
+    <input id="search" class="search reveal" type="search" placeholder="Buscar certificación (ej. ENAP, procesos, 2025)…">
+    <ul class="certs" id="certs">
+      <li>Gestión por procesos en la Administración Pública <em>ENAP-SERVIR · Ago 2026</em></li>
+      <li>Integridad en la Función Pública <em>ENAP-SERVIR · Ago 2026</em></li>
+      <li>Elaboración de Metas en la Gestión del Rendimiento <em>ENAP-SERVIR · Ago 2026</em></li>
+      <li>Control Interno <em>Instituto de Gerencia Intercontinental S.A.C. · Sep 2025</em></li>
+      <li>Nueva Ley de Contrataciones del Estado N.°32069 y su Reglamento <em>INICTEL-UNI · Oct 2025</em></li>
+      <li>Búsqueda Efectiva de Literatura Científica <em>Elsevier Researcher Academy · Oct 2025</em></li>
+      <li>Gestión por Procesos en la Gestión Pública <em>Instituto Peruano de Asuntos Públicos, Política y Gobierno · Sep 2025</em></li>
+      <li>Explorando la IA en Elsevier 2025: Scopus AI <em>Elsevier Researcher Academy · Sep 2025</em></li>
+      <li>Fundamentos de la Investigación Académica <em>Elsevier Researcher Academy · Sep 2025</em></li>
+      <li>Modernización de la Gestión Pública <em>ENAP-SERVIR · May 2025</em></li>
+      <li>Redacción de Contenido UX para Servicios Digitales <em>Secretaría de Gobierno y Transformación Digital, PCM · May 2024</em></li>
+      <li>Integridad en la Función Pública <em>ENAP-SERVIR · Sep 2024</em></li>
+      <li>Gestión Pública Municipal (modalidad online) <em>Dirección de Responsabilidad Social y Desarrollo Sostenible, CEPS-UNI · Ago 2024</em></li>
+      <li>Gestión y Modelamiento de Procesos con BPM y Bizagi <em>Escuela Americana de Innovación · Abr 2023</em></li>
+      <li>Líder en Gestión, Mejora y Rediseño de Procesos <em>Kaizen Certification · Jul 2023</em></li>
+      <li>Coordinación de Transporte y Distribución Logística <em>Zegel · May 2023</em></li>
+      <li>Curso de Capacitación en Modernización de la Gestión Pública 2022-03 <em>ENAP-SERVIR · Nov 2022</em></li>
+      <li>Especialización en Gestión y Políticas de la Gestión Pública <em>PUCP · Nov 2022</em></li>
+      <li>Especialización en Gestión por Procesos en la Administración Pública <em>INAGEP · Oct 2022</em></li>
+    </ul>
+    <p class="empty" id="empty" hidden>No se encontraron resultados.</p>
+  </div>
+</section>
+
+<section id="contacto" class="section contact">
+  <div class="container">
+    <h2 class="reveal">Conectemos</h2>
+    <p class="sub reveal">¿Hablamos de logística, procesos o gestión pública? Escríbeme o conecta en LinkedIn.</p>
+    <div class="contact-grid">
+      <div class="reveal c-list">
+        <a href="mailto:joalfaros@unac.edu.pe">✉️ joalfaros@unac.edu.pe</a>
+        <a href="tel:+51941433475">📞 +51 941-433-475</a>
+        <span>📍 Lima, Perú</span>
+        <a class="btn btn-li" href="https://www.linkedin.com/in/javier-omar-alfaro-sandoval" target="_blank" rel="noopener">Conectar en LinkedIn</a>
+      </div>
+      <form class="reveal form" id="form">
+        <input name="n" placeholder="Tu nombre" required>
+        <input name="e" type="email" placeholder="Tu correo" required>
+        <textarea name="m" rows="4" placeholder="Tu mensaje" required></textarea>
+        <button class="btn btn-li" type="submit">Enviar por correo</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Javier Omar Alfaro Sandoval · Economista colegiado CEL 12009</footer>
+<button id="top" class="to-top" aria-label="Subir">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
